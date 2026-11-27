@@ -1,0 +1,259 @@
+ADMIN,CONTINENT,SUBREGION,ECONOMY,INCOME_GRP,POP_EST,GDP_MD,GDP_PER_CAPITA,AREA_KM2,CLUSTER
+Indonesia,Asia,South-Eastern Asia,Emerging region: MIKT,Lower middle income,270625568.0,1119190.0,4135.566377822808,1892366.6136352886,2
+Malaysia,Asia,South-Eastern Asia,Developing region,Upper middle income,31949777.0,364681.0,11414.195473101425,330072.2421504628,2
+Chile,South America,South America,Emerging region: G20,Upper middle income,18952038.0,282318.0,14896.445437688548,738017.5908693933,2
+Bolivia,South America,South America,Emerging region: G20,Lower middle income,11513100.0,40895.0,3552.040718833329,1092895.4562693126,2
+Peru,South America,South America,Emerging region: G20,Upper middle income,32510453.0,226848.0,6977.694220378904,1298027.4435305772,2
+Argentina,South America,South America,Emerging region: G20,Upper middle income,44938712.0,445445.0,9912.277859676975,2789349.0983146904,2
+Dhekelia Sovereign Base Area,Asia,Western Asia,Developed region: nonG7,High income: nonOECD,7850.0,314.0,40000.0,127.71703274638813,1
+Cyprus,Asia,Western Asia,Developing region,High income: nonOECD,1198575.0,24948.0,20814.717477003942,5407.600046404223,2
+India,Asia,Southern Asia,Emerging region: BRIC,Lower middle income,1366417754.0,2868929.0,2099.598743943135,3165389.005757483,2
+China,Asia,Eastern Asia,Emerging region: BRIC,Upper middle income,1397715000.0,14342903.0,10261.679240760814,9394405.830446959,2
+Israel,Asia,Western Asia,Developed region: nonG7,High income: OECD,9053300.0,394652.0,43592.060353683184,22169.560574984083,2
+Palestine,Asia,Western Asia,Developing region,Lower middle income,4685306.0,16276.0,3473.839275385642,6092.423584810188,2
+Lebanon,Asia,Western Asia,Developing region,Upper middle income,6855713.0,51991.0,7583.602172377986,10029.577474047654,2
+Ethiopia,Africa,Eastern Africa,Least developed region,Low income,112078730.0,95912.0,855.7555925196511,1134602.9167184196,0
+South Sudan,Africa,Eastern Africa,Least developed region,Low income,11062113.0,11998.0,1084.6029144703186,630939.4700157284,0
+Somalia,Africa,Eastern Africa,Least developed region,Low income,10192317.3,4719.0,462.99578997604397,474931.34435803,0
+Kenya,Africa,Eastern Africa,Emerging region: G20,Low income,52573973.0,95503.0,1816.5452323719192,589637.1364584222,0
+Malawi,Africa,Eastern Africa,Least developed region,Low income,18628747.0,7666.0,411.51452644667944,120116.5124762949,0
+United Republic of Tanzania,Africa,Eastern Africa,Least developed region,Low income,58005463.0,63177.0,1089.1560334584349,947673.4499502856,0
+Syria,Asia,Western Asia,Developing region,Lower middle income,17070135.0,98830.0,5789.643725723317,186367.13495189208,2
+Somaliland,Africa,Eastern Africa,Developing region,Lower middle income,5096159.0,17836.0,3499.890800110436,168470.47227204527,2
+France,Europe,Western Europe,Developed region: G7,High income: OECD,67059887.0,2715518.0,40493.92448275375,637161.2161776401,2
+Suriname,South America,South America,Developing region,Upper middle income,581363.0,3697.0,6359.193825544453,146090.75973087363,1
+Guyana,South America,South America,Developing region,Lower middle income,782766.0,5173.0,6608.6161126058105,212614.39664711032,1
+South Korea,Asia,Eastern Asia,Emerging region: MIKT,High income: OECD,51709098.0,1646739.0,31846.213987333525,98741.41387571592,2
+North Korea,Asia,Eastern Asia,Least developed region,Low income,25666161.0,40000.0,1558.472262369117,122519.75249812468,0
+Morocco,Africa,Northern Africa,Developing region,Lower middle income,36471769.0,119700.0,3281.990517103791,593756.8490366905,2
+Western Sahara,Africa,Northern Africa,Least developed region,Low income,603253.0,907.0,1503.5151089178173,90899.97464797737,0
+Costa Rica,North America,Central America,Emerging region: G20,Upper middle income,5047561.0,61801.0,12243.735142576781,51475.489624360525,2
+Nicaragua,North America,Central America,Developing region,Lower middle income,6545502.0,12520.0,1912.7639102394285,129466.58487113446,2
+Republic of the Congo,Africa,Middle Africa,Developing region,Lower middle income,5380508.0,12267.0,2279.8962477149,347204.11493899865,2
+Democratic Republic of the Congo,Africa,Middle Africa,Least developed region,Low income,86790567.0,50400.0,580.708269828448,2340650.4574900223,0
+Bhutan,Asia,Southern Asia,Least developed region,Lower middle income,763092.0,2530.0,3315.4586865017586,40578.244026170214,1
+Ukraine,Europe,Eastern Europe,Developing region,Lower middle income,44385155.0,153781.0,3464.6944456992433,571456.3452909087,2
+Belarus,Europe,Eastern Europe,Developing region,Upper middle income,9466856.0,63080.0,6663.247016749806,207094.82834368089,2
+Namibia,Africa,Southern Africa,Developing region,Upper middle income,2494530.0,12366.0,4957.246455244074,826670.8536212451,2
+South Africa,Africa,Southern Africa,Emerging region: G20,Upper middle income,58558270.0,351431.0,6001.389726848146,1224180.4658882879,2
+Saint Martin,North America,Caribbean,Developing region,High income: nonOECD,38002.0,562.0,14788.695331824641,68.65327843456691,1
+Sint Maarten,North America,Caribbean,Developing region,High income: nonOECD,40733.0,1185.0,29091.891095671814,23.485656909000888,1
+Oman,Asia,Western Asia,Developing region,High income: nonOECD,4974986.0,76331.0,15342.957749026831,312789.2606449182,2
+Uzbekistan,Asia,Central Asia,Developing region,Lower middle income,33580650.0,57921.0,1724.8326044909793,448182.4485122965,2
+Kazakhstan,Asia,Central Asia,Developing region,Upper middle income,18513930.0,181665.0,9812.341301927792,2712412.5162758925,2
+Tajikistan,Asia,Central Asia,Developing region,Low income,9321018.0,8116.0,870.7203440654229,142454.39979246972,0
+Lithuania,Europe,Northern Europe,Developed region: nonG7,Upper middle income,2786844.0,54627.0,19601.743046973566,64786.08236803335,2
+Brazil,South America,South America,Emerging region: BRIC,Upper middle income,211049527.0,1839758.0,8717.18608495152,8523997.165858807,2
+Uruguay,South America,South America,Emerging region: G20,Upper middle income,3461734.0,56045.0,16189.86323039263,177836.83172037278,2
+Mongolia,Asia,Eastern Asia,Developing region,Lower middle income,3225167.0,13996.0,4339.620242920754,1564041.247521217,2
+Russia,Europe,Eastern Europe,Emerging region: BRIC,Upper middle income,144373535.0,1699876.0,11774.152374948775,16923965.72327554,2
+Czechia,Europe,Eastern Europe,Developed region: nonG7,High income: OECD,10669709.0,250680.0,23494.5489141269,78672.97539094546,2
+Germany,Europe,Western Europe,Developed region: G7,High income: OECD,83132799.0,3861123.0,46445.2423886269,357176.7668533975,2
+Estonia,Europe,Northern Europe,Developed region: nonG7,High income: OECD,1326590.0,31471.0,23723.23023692324,45678.206500778244,2
+Latvia,Europe,Northern Europe,Developed region: nonG7,Upper middle income,1912789.0,34102.0,17828.417039202966,64402.9934794647,2
+Norway,Europe,Northern Europe,Developed region: nonG7,High income: OECD,5347896.0,403336.0,75419.56687265422,380388.40391024447,2
+Sweden,Europe,Northern Europe,Developed region: nonG7,High income: OECD,10285453.0,530883.0,51614.93616275336,444489.8247627385,2
+Finland,Europe,Northern Europe,Developed region: nonG7,High income: OECD,5520314.0,269296.0,48782.73228660544,331677.3179975458,2
+Vietnam,Asia,South-Eastern Asia,Emerging region: G20,Lower middle income,96462106.0,261921.0,2715.2734981755425,330726.74317737395,2
+Cambodia,Asia,South-Eastern Asia,Least developed region,Low income,16486542.0,27089.0,1643.0977460282454,182160.74704058748,0
+Luxembourg,Europe,Western Europe,Developed region: nonG7,High income: OECD,619896.0,71104.0,114703.11148966923,2605.604886284596,2
+United Arab Emirates,Asia,Western Asia,Developing region,High income: nonOECD,9770529.0,421142.0,43103.29563527215,71406.55256747249,2
+Belgium,Europe,Western Europe,Developed region: nonG7,High income: OECD,11484055.0,533097.0,46420.624073987805,30629.734380542188,2
+Georgia,Asia,Western Asia,Developing region,Lower middle income,3720382.0,17477.0,4697.635887927638,69617.74863207866,2
+North Macedonia,Europe,Southern Europe,Developing region,Upper middle income,2083459.0,12547.0,6022.196741092577,25405.753940948227,2
+Albania,Europe,Southern Europe,Developing region,Lower middle income,2854191.0,15279.0,5353.180638576746,28361.756434455605,2
+Azerbaijan,Asia,Western Asia,Developing region,Upper middle income,10023318.0,48047.0,4793.522464317704,86345.72484429438,2
+Kosovo,Europe,Southern Europe,Developing region,Lower middle income,1794248.0,7926.0,4417.449538748267,10919.424103957594,2
+Turkey,Asia,Western Asia,Emerging region: MIKT,Upper middle income,83429615.0,761425.0,9126.555360467622,781171.3704787656,2
+Spain,Europe,Southern Europe,Developed region: nonG7,High income: OECD,47076781.0,1393490.0,29600.36711091185,507461.48246347805,2
+Laos,Asia,South-Eastern Asia,Least developed region,Lower middle income,7169455.0,18173.0,2534.781235114803,229338.99422804557,2
+Kyrgyzstan,Asia,Central Asia,Developing region,Low income,6456900.0,8454.0,1309.2970310830274,199157.48726295706,0
+Armenia,Asia,Western Asia,Developing region,Lower middle income,2957731.0,13672.0,4622.46228612406,29621.16540116136,2
+Denmark,Europe,Northern Europe,Developed region: nonG7,High income: OECD,5818553.0,350104.0,60170.28632376469,42589.8499486977,2
+Libya,Africa,Northern Africa,Developing region,Upper middle income,6777452.0,52091.0,7685.926805531046,1630170.1447310946,2
+Tunisia,Africa,Northern Africa,Developing region,Upper middle income,11694719.0,38796.0,3317.394800165784,157004.97851479624,2
+Romania,Europe,Eastern Europe,Developed region: nonG7,Upper middle income,19356544.0,250077.0,12919.506705329215,236333.50375151596,2
+Hungary,Europe,Eastern Europe,Developed region: nonG7,High income: OECD,9769949.0,163469.0,16731.817126169237,93154.74691409983,2
+Slovakia,Europe,Eastern Europe,Developed region: nonG7,High income: OECD,5454073.0,105079.0,19266.152103208005,48416.55136940066,2
+Poland,Europe,Eastern Europe,Developed region: nonG7,High income: OECD,37970874.0,595858.0,15692.501573706204,312917.00195819256,2
+Ireland,Europe,Northern Europe,Developed region: nonG7,High income: OECD,4941444.0,388698.0,78660.81250743709,69315.05900531111,2
+United Kingdom,Europe,Northern Europe,Developed region: G7,High income: OECD,66834405.0,2829108.0,42330.11425776888,243280.44674586697,2
+Greece,Europe,Southern Europe,Developed region: nonG7,High income: OECD,10716322.0,209852.0,19582.46495392729,131537.62362312677,2
+Zambia,Africa,Eastern Africa,Least developed region,Lower middle income,17861030.0,23309.0,1305.0199232631041,756420.3555543903,2
+Sierra Leone,Africa,Western Africa,Least developed region,Low income,7813215.0,4121.0,527.439728716028,72072.6679851626,0
+Guinea,Africa,Western Africa,Least developed region,Low income,12771246.0,12296.0,962.7878125595577,245839.3743539926,0
+Liberia,Africa,Western Africa,Least developed region,Low income,4937374.0,3070.0,621.788019299328,95923.87877338377,0
+Central African Republic,Africa,Middle Africa,Least developed region,Low income,4745185.0,2220.0,467.84266577593917,622033.297732745,0
+Sudan,Africa,Northern Africa,Developing region,Lower middle income,42813238.0,30513.0,712.7001232656124,1866164.149822442,0
+Djibouti,Africa,Eastern Africa,Least developed region,Lower middle income,973560.0,3324.0,3414.2733883890055,21982.291677800247,1
+Eritrea,Africa,Eastern Africa,Least developed region,Low income,6081196.0,2065.0,339.5713606336648,123247.52952970158,0
+Austria,Europe,Western Europe,Developed region: nonG7,High income: OECD,8877067.0,445075.0,50137.618652647325,83943.46226303668,2
+Iraq,Asia,Western Asia,Developing region,Lower middle income,39309783.0,234094.0,5955.107918046762,438564.0851914716,2
+Italy,Europe,Southern Europe,Developed region: G7,High income: OECD,60297396.0,2003576.0,33228.23426736372,301351.3769075687,2
+Switzerland,Europe,Western Europe,Developed region: nonG7,High income: OECD,8574832.0,703082.0,81993.67637756634,41418.62499072311,2
+Iran,Asia,Southern Asia,Emerging region: G20,Upper middle income,82913906.0,453996.0,5475.510947463988,1627124.0526065615,2
+Netherlands,Europe,Western Europe,Developed region: nonG7,High income: OECD,17332850.0,907050.0,52331.26692955861,37337.03394394583,2
+Liechtenstein,Europe,Western Europe,Developed region: nonG7,High income: nonOECD,38019.0,6876.0,180856.9399510771,137.18359587685464,1
+Ivory Coast,Africa,Western Africa,Developing region,Lower middle income,25716544.0,58539.0,2276.3167554707197,322759.6904006463,2
+Republic of Serbia,Europe,Southern Europe,Developing region,Upper middle income,6944975.0,51475.0,7411.833735902577,77644.01708570121,2
+Mali,Africa,Western Africa,Least developed region,Low income,19658031.0,17279.0,878.9791815874133,1259626.3884270475,0
+Senegal,Africa,Western Africa,Least developed region,Lower middle income,16296364.0,23578.0,1446.825807278237,197383.46703173977,2
+Nigeria,Africa,Western Africa,Emerging region: G20,Lower middle income,200963599.0,448120.0,2229.856562232447,913257.2530690016,2
+Benin,Africa,Western Africa,Least developed region,Low income,11801151.0,14390.0,1219.3725849283685,116851.06562848773,0
+Angola,Africa,Middle Africa,Least developed region,Upper middle income,31825295.0,88815.0,2790.7046894616374,1252237.0649384814,2
+Croatia,Europe,Southern Europe,Developed region: nonG7,High income: nonOECD,4067500.0,60752.0,14935.955746773203,55023.08597293381,2
+Slovenia,Europe,Southern Europe,Developed region: nonG7,High income: OECD,2087946.0,54174.0,25946.07331798811,20321.926127197414,2
+Qatar,Asia,Western Asia,Developing region,High income: nonOECD,2832067.0,175837.0,62087.867271501695,11197.801820941448,2
+Saudi Arabia,Asia,Western Asia,Developed region: nonG7,High income: nonOECD,34268528.0,792966.0,23139.77419747939,1930317.91606318,2
+Botswana,Africa,Southern Africa,Developing region,Upper middle income,2303697.0,18340.0,7961.116414181205,581814.852182707,2
+Zimbabwe,Africa,Eastern Africa,Emerging region: G20,Low income,14645468.0,21440.0,1463.9340989308091,391403.62990615534,0
+Pakistan,Asia,Southern Asia,Emerging region: G20,Lower middle income,216565318.0,278221.0,1284.69785729957,875892.442068389,2
+Bulgaria,Europe,Eastern Europe,Developed region: nonG7,Upper middle income,6975761.0,68558.0,9828.031665649096,112820.34903654712,2
+Thailand,Asia,South-Eastern Asia,Emerging region: G20,Upper middle income,69625582.0,543548.0,7806.728279844037,517429.80141388194,2
+San Marino,Europe,Southern Europe,Developed region: nonG7,High income: nonOECD,33860.0,1655.0,48877.731836975785,60.33296332952818,1
+Haiti,North America,Caribbean,Least developed region,Low income,11263077.0,14332.0,1272.4764289545387,27034.59481320597,0
+Dominican Republic,North America,Caribbean,Developing region,Upper middle income,10738958.0,88941.0,8282.088448432334,48697.89767916405,2
+Chad,Africa,Middle Africa,Least developed region,Low income,15946876.0,11314.0,709.4806531385834,1273567.0469496571,0
+Kuwait,Asia,Western Asia,Developing region,High income: nonOECD,4207083.0,134628.0,32000.31946125142,17535.108502823452,2
+El Salvador,North America,Central America,Developing region,Lower middle income,6453553.0,27022.0,4187.150860928856,20662.181124873012,2
+Guatemala,North America,Central America,Developing region,Lower middle income,16604026.0,76710.0,4619.963856958548,109437.32719823354,2
+East Timor,Asia,South-Eastern Asia,Least developed region,Lower middle income,1293119.0,2017.0,1559.794574203921,15179.018243790537,1
+Brunei,Asia,South-Eastern Asia,Developing region,High income: nonOECD,433285.0,13469.0,31085.77495182155,5754.598388852121,1
+Monaco,Europe,Western Europe,Developed region: nonG7,High income: nonOECD,38964.0,7188.0,184477.97967354482,18.845437717070343,1
+Algeria,Africa,Northern Africa,Developing region,Upper middle income,43053054.0,171091.0,3973.9573410982644,2317478.5925977016,2
+Mozambique,Africa,Eastern Africa,Least developed region,Low income,30366036.0,15291.0,503.55601238172807,792793.3618723587,0
+eSwatini,Africa,Southern Africa,Developing region,Lower middle income,1148130.0,4471.0,3894.1583270187175,17181.015795516723,1
+Burundi,Africa,Eastern Africa,Least developed region,Low income,11530580.0,3012.0,261.2184296019801,27222.408762751238,0
+Rwanda,Africa,Eastern Africa,Least developed region,Low income,12626950.0,10354.0,819.9921596268299,25475.16623386471,0
+Myanmar,Asia,South-Eastern Asia,Least developed region,Low income,54045420.0,76085.0,1407.7973674735065,666446.0915686692,0
+Bangladesh,Asia,Southern Asia,Least developed region,Low income,163046161.0,302571.0,1855.7382654351488,137523.62401599274,0
+Andorra,Europe,Southern Europe,Developed region: nonG7,High income: nonOECD,77142.0,3154.0,40885.639470068185,452.5054944228214,1
+Afghanistan,Asia,Southern Asia,Least developed region,Low income,38041754.0,19291.0,507.1006978279708,643830.738304123,0
+Montenegro,Europe,Southern Europe,Developing region,Upper middle income,622137.0,5542.0,8908.005792936283,13734.751397283513,1
+Bosnia and Herzegovina,Europe,Southern Europe,Developing region,Upper middle income,3301000.0,20164.0,6108.451984247198,51837.343984317915,2
+Uganda,Africa,Eastern Africa,Least developed region,Low income,44269594.0,35165.0,794.3375310828466,243479.7990987428,0
+US Naval Base Guantanamo Bay,North America,Caribbean,Developed region: nonG7,High income: nonOECD,6000.0,240.0,40000.0,65.69650976181845,1
+Cuba,North America,Caribbean,Emerging region: G20,Upper middle income,11333483.0,100023.0,8825.442275777004,110468.82889067572,2
+Honduras,North America,Central America,Developing region,Lower middle income,9746117.0,25095.0,2574.871612971607,112893.86318110785,2
+Ecuador,South America,South America,Developing region,Upper middle income,17373662.0,107435.0,6183.785548492885,256729.01893487622,2
+Colombia,South America,South America,Developing region,Upper middle income,50339443.0,323615.0,6428.656749340671,1142648.2428770708,2
+Paraguay,South America,South America,Emerging region: G20,Lower middle income,7044636.0,38145.0,5414.758122350111,401755.7004310195,2
+Brazilian Island,South America,South America,Emerging region: BRIC,Upper middle income,0.0,0.0,7806.728279844037,2.83402255932953,3
+Portugal,Europe,Southern Europe,Developed region: nonG7,High income: OECD,10269417.0,238785.0,23252.050238100175,91507.43320391628,2
+Moldova,Europe,Eastern Europe,Developing region,Lower middle income,2657637.0,11968.0,4503.248562538827,33189.918538067715,2
+Turkmenistan,Asia,Central Asia,Developing region,Upper middle income,5942089.0,40761.0,6859.708765721954,471503.20368753927,2
+Jordan,Asia,Western Asia,Developing region,Upper middle income,10101694.0,44502.0,4405.399728006016,89139.83724395762,2
+Nepal,Asia,Southern Asia,Least developed region,Low income,28608710.0,30641.0,1071.0374567745278,147653.2821628371,0
+Lesotho,Africa,Southern Africa,Least developed region,Lower middle income,2125268.0,2376.0,1117.976650474199,30210.60287402157,0
+Cameroon,Africa,Middle Africa,Developing region,Lower middle income,25876380.0,39007.0,1507.4365115986084,467375.59970941115,2
+Gabon,Africa,Middle Africa,Developing region,Upper middle income,2172579.0,16874.0,7766.806178279363,261718.2029838054,2
+Niger,Africa,Western Africa,Least developed region,Low income,23310715.0,12911.0,553.8654648731281,1187814.33947575,0
+Burkina Faso,Africa,Western Africa,Least developed region,Low income,20321378.0,15990.0,786.8560882042547,274439.99040223245,0
+Togo,Africa,Western Africa,Least developed region,Low income,8082366.0,5490.0,679.2565444326575,57229.39365054379,0
+Ghana,Africa,Western Africa,Developing region,Lower middle income,30417856.0,66983.0,2202.0947169978053,240212.9310238108,2
+Guinea-Bissau,Africa,Western Africa,Least developed region,Low income,1920922.0,1339.0,697.0610987848544,33031.114561468785,0
+Gibraltar,Europe,Southern Europe,Developed region: nonG7,High income: OECD,33701.0,2044.0,60651.01925758879,3.6999828592856012,1
+United States of America,North America,Northern America,Developed region: G7,High income: OECD,328239523.0,21433226.0,65297.51750827398,9469009.104998723,2
+Canada,North America,Northern America,Developed region: G7,High income: OECD,37589262.0,1736425.0,46194.70847818188,9916643.68117299,2
+Mexico,North America,Central America,Emerging region: MIKT,Upper middle income,127575529.0,1268870.0,9946.029696651307,1966640.4529818723,2
+Belize,North America,Central America,Developing region,Lower middle income,390353.0,1879.0,4813.591800242345,22421.38073702063,1
+Panama,North America,Central America,Developing region,Upper middle income,4246439.0,66800.0,15730.827641701671,75010.52462212303,2
+Venezuela,South America,South America,Emerging region: G20,Upper middle income,28515829.0,482359.0,16915.482274774477,918623.4894760995,2
+Papua New Guinea,Oceania,Melanesia,Developing region,Lower middle income,8776109.0,24829.0,2829.1581155156573,468204.902741817,2
+Egypt,Africa,Northern Africa,Emerging region: G20,Lower middle income,100388073.0,303092.0,3019.203287227159,1005118.657888946,2
+Yemen,Asia,Western Asia,Least developed region,Lower middle income,29161922.0,22581.0,774.3316781383614,455667.4154322887,0
+Mauritania,Africa,Western Africa,Least developed region,Low income,4525696.0,7600.0,1679.2997143422801,1041681.046500919,0
+Equatorial Guinea,Africa,Middle Africa,Least developed region,High income: nonOECD,1355986.0,11026.0,8131.352388593982,26850.915564441864,2
+Gambia,Africa,Western Africa,Least developed region,Low income,2347706.0,1826.0,777.7805227741463,10564.199300363445,0
+Hong Kong S.A.R.,Asia,Eastern Asia,Developing region,High income: nonOECD,7507400.0,365711.0,48713.40277592775,1041.1643982460748,2
+Vatican,Europe,Southern Europe,Developed region: nonG7,High income: nonOECD,825.0,17721.5,21480606.060606062,0.012212808651227348,1
+Northern Cyprus,Asia,Western Asia,Developing region,Upper middle income,326000.0,3600.0,11042.944785276073,3326.8610115742213,1
+Cyprus No Mans Area,Asia,Western Asia,Developing region,High income: nonOECD,10000.0,280.0,28000.0,341.7791475570316,1
+Siachen Glacier,Asia,Southern Asia,Developing region,Lower middle income,6000.0,15.0,2500.0,2092.209265230567,1
+Baykonur Cosmodrome,Asia,Central Asia,Developed region: nonG7,Upper middle income,36175.0,596.0,16475.46648237733,6500.075477675275,1
+Akrotiri Sovereign Base Area,Asia,Western Asia,Developed region: nonG7,High income: nonOECD,7850.0,314.0,40000.0,98.92017310998168,1
+Southern Patagonian Ice Field,South America,South America,,,0.0,0.0,7806.728279844037,1407.5116148346494,3
+Bir Tawil,Africa,Northern Africa,Least developed region,Low income,0.0,0.0,7806.728279844037,2029.1254866099628,3
+Antarctica,Antarctica,Antarctica,Developing region,High income: nonOECD,4490.0,898.0,200000.0,12281652.39032986,1
+Australia,Oceania,Australia and New Zealand,Developed region: nonG7,High income: OECD,25364307.0,1396567.0,55060.32551963671,7723183.143068248,2
+Greenland,North America,Northern America,Developed region: nonG7,High income: nonOECD,56225.0,3051.0,54264.117385504665,2142676.2084874325,1
+Fiji,Oceania,Melanesia,Developing region,Lower middle income,889953.0,5496.0,6175.607026438475,19034.23587935353,1
+New Zealand,Oceania,Australia and New Zealand,Developed region: nonG7,High income: OECD,4917000.0,206928.0,42084.19768151312,268712.4098075644,2
+New Caledonia,Oceania,Melanesia,Developing region,High income: nonOECD,287800.0,10770.0,37421.82070882557,18934.521739192147,1
+Madagascar,Africa,Eastern Africa,Least developed region,Low income,26969307.0,14114.0,523.3356570860349,596082.7358924362,0
+Philippines,Asia,South-Eastern Asia,Emerging region: G20,Lower middle income,108116615.0,376795.0,3485.079513449436,295090.1231324515,2
+Sri Lanka,Asia,Southern Asia,Developing region,Lower middle income,21803000.0,84008.0,3853.0477457230654,66722.47501852442,2
+Curaçao,North America,Caribbean,Developing region,High income: nonOECD,157538.0,3101.0,19684.139699628027,466.08657186420226,1
+Aruba,North America,Caribbean,Developing region,High income: nonOECD,106314.0,3056.0,28745.03828282258,170.80413478209294,1
+The Bahamas,North America,Caribbean,Developing region,High income: nonOECD,389482.0,13578.0,34861.68808828136,12660.458574167353,1
+Turks and Caicos Islands,North America,Caribbean,Developing region,High income: nonOECD,38191.0,1197.0,31342.46288392553,447.3968816332027,1
+Taiwan,Asia,Eastern Asia,Developed region: nonG7,High income: nonOECD,23568378.0,1127000.0,47818.30977082937,36362.197942004306,2
+Japan,Asia,Eastern Asia,Developed region: G7,High income: OECD,126264931.0,5081769.0,40246.87583284705,374167.9842590769,2
+Saint Pierre and Miquelon,North America,Northern America,Developed region: nonG7,Upper middle income,5997.0,215.0,35851.25896281474,242.64001189551,1
+Iceland,Europe,Northern Europe,Developed region: nonG7,High income: OECD,361313.0,24188.0,66944.72659439323,101950.44024513739,1
+Pitcairn Islands,Oceania,Polynesia,Least developed region,Low income,54.0,0.0,0.0,42.75893160096199,3
+French Polynesia,Oceania,Polynesia,Developing region,High income: nonOECD,279287.0,5490.0,19657.19850906057,3355.6813788237496,1
+French Southern and Antarctic Lands,Seven seas (open ocean),Seven seas (open ocean),Developing region,High income: nonOECD,140.0,16.0,114285.71428571429,7273.233102887287,1
+Seychelles,Seven seas (open ocean),Eastern Africa,Developing region,Upper middle income,97625.0,1703.0,17444.302176696543,438.5194030618846,1
+Kiribati,Oceania,Micronesia,Least developed region,Lower middle income,117606.0,194.0,1649.57570191997,956.2439777720786,1
+Marshall Islands,Oceania,Micronesia,Developing region,Lower middle income,58791.0,221.0,3759.0787705601197,165.88526123999372,1
+Trinidad and Tobago,North America,Caribbean,Developing region,High income: nonOECD,1394973.0,24269.0,17397.469341700522,5155.176531674656,2
+Grenada,North America,Caribbean,Developing region,Upper middle income,112003.0,1210.0,10803.282054944957,349.3907794640938,1
+Saint Vincent and the Grenadines,North America,Caribbean,Developing region,Upper middle income,110589.0,824.0,7451.0123068297935,369.9512887969869,1
+Barbados,North America,Caribbean,Developing region,High income: nonOECD,287025.0,5209.0,18148.24492640014,446.8763692813054,1
+Saint Lucia,North America,Caribbean,Developing region,Upper middle income,182790.0,2122.0,11608.950161387384,608.7476692878193,1
+Dominica,North America,Caribbean,Developing region,Upper middle income,71808.0,582.0,8104.946524064171,734.5382348557251,1
+United States Minor Outlying Islands,North America,Seven seas (open ocean),Least developed region,Low income,300.0,0.0,0.0,28.166299933538717,3
+Montserrat,North America,Caribbean,Developing region,Lower middle income,4649.0,44.0,9464.400946440095,100.15454306504715,1
+Antigua and Barbuda,North America,Caribbean,Developing region,Upper middle income,97118.0,1661.0,17102.905743528492,454.3568133358559,1
+Saint Kitts and Nevis,North America,Caribbean,Developing region,High income: nonOECD,52834.0,1053.0,19930.34788204565,265.59187979092735,1
+United States Virgin Islands,North America,Caribbean,Developing region,High income: nonOECD,106631.0,3855.0,36152.71356359783,356.72671949296785,1
+Saint Barthelemy,North America,Caribbean,Developed region: nonG7,High income: OECD,9961.0,255.0,25599.83937355687,24.5553415648566,1
+Puerto Rico,North America,Caribbean,Developing region,High income: nonOECD,3193694.0,104988.0,32873.531402820685,9054.782711389145,2
+Anguilla,North America,Caribbean,Developing region,Upper middle income,14731.0,175.0,11879.709456248727,87.8938225520714,1
+British Virgin Islands,North America,Caribbean,Developed region: nonG7,High income: OECD,30030.0,500.0,16650.01665001665,145.71740107197394,1
+Jamaica,North America,Caribbean,Developing region,Upper middle income,2948279.0,16458.0,5582.239672703974,11092.81996975093,2
+Cayman Islands,North America,Caribbean,Emerging region: G20,High income: nonOECD,64948.0,5517.0,84944.87898010717,310.8250536582545,1
+Bermuda,North America,Northern America,Developed region: nonG7,High income: nonOECD,63918.0,7484.0,117087.51838292813,62.482331357186844,1
+Heard Island and McDonald Islands,Seven seas (open ocean),Seven seas (open ocean),Least developed region,Low income,0.0,0.0,7806.728279844037,394.1067164646498,3
+Saint Helena,Seven seas (open ocean),Western Africa,Developing region,Lower middle income,4534.0,31.0,6837.229819144243,368.1740011805922,1
+Mauritius,Seven seas (open ocean),Eastern Africa,Developing region,Upper middle income,1265711.0,14048.0,11098.900143871706,2024.7753660944702,2
+Comoros,Africa,Eastern Africa,Least developed region,Low income,850886.0,1165.0,1369.1610862089633,1682.4939028649223,0
+São Tomé and Principe,Africa,Middle Africa,Least developed region,Lower middle income,215056.0,418.0,1943.6797857302283,1044.1457800059843,1
+Cabo Verde,Africa,Western Africa,Developing region,Lower middle income,549935.0,1981.0,3602.2439015520017,3949.174014878386,1
+Malta,Europe,Southern Europe,Developed region: nonG7,High income: nonOECD,502653.0,14989.0,29819.776267126625,326.36995177925786,1
+Jersey,Europe,Northern Europe,Developed region: nonG7,High income: nonOECD,107800.0,5080.0,47124.30426716141,118.93382509831358,1
+Guernsey,Europe,Northern Europe,Developed region: nonG7,High income: nonOECD,62792.0,3465.0,55182.18881386164,73.90919296560521,1
+Isle of Man,Europe,Northern Europe,Developed region: nonG7,High income: nonOECD,84584.0,7491.0,88562.84876572402,573.5982506535216,1
+Aland,Europe,Northern Europe,Developed region: nonG7,High income: OECD,29884.0,1563.0,52302.23530986481,938.8727796611373,1
+Faroe Islands,Europe,Northern Europe,Developed region: nonG7,High income: nonOECD,48678.0,3116.0,64012.490241998436,1323.5300361240274,1
+Indian Ocean Territories,Asia,Seven seas (open ocean),Developed region: nonG7,High income: nonOECD,2387.0,35.0,14662.756598240469,112.6310742528205,1
+British Indian Ocean Territory,Seven seas (open ocean),Seven seas (open ocean),Developed region: nonG7,High income: nonOECD,3000.0,120.0,40000.0,49.375474384584834,1
+Singapore,Asia,South-Eastern Asia,Developing region,High income: nonOECD,5703569.0,372062.0,65233.18995527187,513.9397682188127,2
+Norfolk Island,Oceania,Australia and New Zealand,Developing region,Lower middle income,2169.0,32.0,14753.34255417243,41.29332244087314,1
+Cook Islands,Oceania,Polynesia,Developing region,Upper middle income,17459.0,244.0,13975.599977089181,192.12096413713894,1
+Tonga,Oceania,Polynesia,Developing region,Lower middle income,104494.0,512.0,4899.802859494325,606.2252724980268,1
+Wallis and Futuna,Oceania,Polynesia,Developing region,Lower middle income,11558.0,60.0,5191.2095518255755,140.16316951349796,1
+Samoa,Oceania,Polynesia,Least developed region,Lower middle income,197097.0,852.0,4322.744638426764,2797.054193957615,1
+Solomon Islands,Oceania,Melanesia,Least developed region,Lower middle income,669823.0,1589.0,2372.268494811316,27373.25931936822,1
+Tuvalu,Oceania,Polynesia,Least developed region,Upper middle income,11646.0,47.0,4035.7204190279926,23.165619378129055,1
+Maldives,Seven seas (open ocean),Southern Asia,Developing region,Upper middle income,530953.0,5642.0,10626.175951543733,109.46782377238482,1
+Nauru,Oceania,Micronesia,Developing region,Lower middle income,12581.0,118.0,9379.22263731023,28.961013315402248,1
+Federated States of Micronesia,Oceania,Micronesia,Developing region,Lower middle income,113815.0,401.0,3523.2614330272813,637.9735666724597,1
+South Georgia and the Islands,Seven seas (open ocean),Seven seas (open ocean),Least developed region,Low income,30.0,0.0,0.0,3912.856340502926,3
+Falkland Islands,South America,South America,Developed region: nonG7,High income: OECD,3398.0,282.0,82989.99411418481,11579.285041382054,1
+Vanuatu,Oceania,Melanesia,Least developed region,Lower middle income,299882.0,934.0,3114.5583929679005,12366.728898030287,1
+Niue,Oceania,Polynesia,Developing region,Upper middle income,1620.0,10.0,6172.83950617284,221.7544878743072,1
+American Samoa,Oceania,Polynesia,Developing region,Upper middle income,55312.0,636.0,11498.40902516633,181.37575219664816,1
+Palau,Oceania,Micronesia,Developing region,Upper middle income,18008.0,268.0,14882.274544646823,495.1427611525214,1
+Guam,Oceania,Micronesia,Developing region,High income: nonOECD,167294.0,5920.0,35386.80406948247,567.5751711436194,1
+Northern Mariana Islands,Oceania,Micronesia,Developing region,High income: nonOECD,57216.0,1323.0,23122.90268456376,582.5949594990918,1
+Bahrain,Asia,Western Asia,Developing region,High income: nonOECD,1641172.0,38574.0,23503.93499279783,690.9460042229646,2
+Coral Sea Islands,Oceania,Australia and New Zealand,Least developed region,Low income,4.0,0.0,0.0,0.020836025399586913,3
+Spratly Islands,Asia,South-Eastern Asia,Least developed region,Low income,100.0,0.0,0.0,12.055741218463416,3
+Clipperton Island,Seven seas (open ocean),Central America,Least developed region,Low income,0.0,0.0,7806.728279844037,5.033477247105568,3
+Macao S.A.R,Asia,Eastern Asia,Developing region,High income: nonOECD,640445.0,53859.0,84096.2143509591,30.221151637922762,2
+Ashmore and Cartier Islands,Oceania,Australia and New Zealand,Least developed region,Low income,0.0,0.0,7806.728279844037,2.7119739081846976,3
+Bajo Nuevo Bank (Petrel Is.),North America,Caribbean,Least developed region,Low income,0.0,0.0,7806.728279844037,0.03606979966527159,3
+Serranilla Bank,North America,Caribbean,Least developed region,Low income,0.0,0.0,7806.728279844037,0.10589411866155922,3
+Scarborough Reef,Asia,South-Eastern Asia,Least developed region,Low income,0.0,0.0,7806.728279844037,0.09835497858727028,3
